@@ -72,7 +72,7 @@ Direct comparison between our 64-dimensional **Convolutional $\beta$-VAE ($\beta
 
 #### Visual Synthesis & Latent Space Interpolation
 * **Side-by-Side Comparison (Real Anime Faces vs. $\beta$-VAE vs. DCGAN):**
-![Anime VAE vs GAN](assets/anime_vae_vs_gan.jpg)
+![Anime VAE vs GAN](assets/anime_vae_vs_gan.png)
 
 * **Continuous Latent Space Morphing ($\alpha = 0.0 \rightarrow 1.0$ via Reparameterization Trick):**
 ![Anime Morphing](assets/anime_morphing.png)
